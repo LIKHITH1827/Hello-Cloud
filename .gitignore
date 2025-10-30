@@ -1,0 +1,58 @@
+# ==========================================================
+#  JAVA / SPRING BOOT / MAVEN
+# ==========================================================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.log
+logs/
+!src/main/resources/
+
+# Maven wrapper and build files
+.mvn/
+.settings/
+.idea/
+*.iws
+*.ipr
+*.iml
+
+# ==========================================================
+#  NODE / REACT
+# ==========================================================
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# ==========================================================
+#  SYSTEM & EDITOR FILES
+# ==========================================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+dist/
+out/
+coverage/
+.env
+
+# ==========================================================
+#  OS / IDE / MISC
+# ==========================================================
+*.tmp
+*.bak
+*.backup
+*.orig
+*.rej
+*.log
+.cache/
+.gradle/
+.classpath
+.project
+bin/
